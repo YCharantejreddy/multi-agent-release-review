@@ -1,0 +1,87 @@
+{
+  "Routine release": {
+    "decision": "ready",
+    "findings": [
+      {
+        "source": "metrics",
+        "status": "pass",
+        "evidence": "Error rate 0.2% (limit below 1%)",
+        "attempts": 1
+      },
+      {
+        "source": "change record",
+        "status": "pass",
+        "evidence": "Recorded",
+        "attempts": 1
+      }
+    ]
+  },
+  "High error rate": {
+    "decision": "hold",
+    "findings": [
+      {
+        "source": "metrics",
+        "status": "block",
+        "evidence": "Error rate 4.5% (limit below 1%)",
+        "attempts": 1
+      },
+      {
+        "source": "change record",
+        "status": "pass",
+        "evidence": "Recorded",
+        "attempts": 1
+      }
+    ]
+  },
+  "Missing approval": {
+    "decision": "hold",
+    "findings": [
+      {
+        "source": "metrics",
+        "status": "pass",
+        "evidence": "Error rate 0.1% (limit below 1%)",
+        "attempts": 1
+      },
+      {
+        "source": "change record",
+        "status": "block",
+        "evidence": "Missing",
+        "attempts": 1
+      }
+    ]
+  },
+  "Transient timeout": {
+    "decision": "ready",
+    "findings": [
+      {
+        "source": "metrics",
+        "status": "pass",
+        "evidence": "Error rate 0.5% (limit below 1%)",
+        "attempts": 2
+      },
+      {
+        "source": "change record",
+        "status": "pass",
+        "evidence": "Recorded",
+        "attempts": 1
+      }
+    ]
+  },
+  "Unavailable metrics": {
+    "decision": "escalate",
+    "findings": [
+      {
+        "source": "metrics",
+        "status": "unknown",
+        "evidence": "No response",
+        "attempts": 2
+      },
+      {
+        "source": "change record",
+        "status": "pass",
+        "evidence": "Recorded",
+        "attempts": 1
+      }
+    ]
+  }
+}
